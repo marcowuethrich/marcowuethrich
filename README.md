@@ -34,6 +34,6 @@ On the side, I run an agentic software factory: isolated AI agents write the cod
 
 * Spring Certified Professional, Kotlin Developer (JetBrains Academy / Hyperskill), Oracle Java SE 8
 * iSAQB® CPSA Foundation, ISTQB® Certified Tester
-* BSc Computer Science (FFHS) · Dipl. Techniker HF Informatik
+* BSc Computer Science (FFHS) · Dipl. Techniker HF Informatik, Professional Bachelor (Höhere Fachschule Uster)
 
 📫 [marcow.dev](https://marcow.dev) · [LinkedIn](https://www.linkedin.com/in/marco-wuethrich-zh/)
