@@ -12,7 +12,7 @@ I'm a software engineer with 8+ years of experience across backend and frontend 
 
 ### [Muryo](https://muryo.ch/)
 
-My main personal project is a web app designed to help neighbours in Switzerland give away things they no longer need and pick up items nearby for free.
+My latest personal project is a web app designed to help neighbours in Switzerland give away things they no longer need and pick up items nearby for free.
 
 * **Backend:** Kotlin and Spring Boot, with jOOQ and PostgreSQL.
 * **Frontend:** Server-rendered HTML, htmx and TypeScript.
