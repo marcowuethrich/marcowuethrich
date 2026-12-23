@@ -20,7 +20,7 @@ My main personal project is a web app designed to help neighbours in Switzerland
 
 ### [AirPace](https://airpace.io)
 
-My other personal project is a breathwork app for iOS and Android built with Kotlin Multiplatform and Compose Multiplatform.
+My agentic software factory built AirPace, my breathwork app for iOS and Android, with Kotlin Multiplatform and Compose Multiplatform.
 
 * **Quality gates:** about 4,000 automated tests (JVM and iOS simulator), a coverage gate on the core logic, Maestro end-to-end flows on Android and iOS, and static analysis held at zero findings.
 
